@@ -1,147 +1,10 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T20:29:39.890Z",
+  "updatedAt": "2026-12-26T19:22:26.207Z",
   "keywords": {
     "액막이명태": {
       "searchUrl": "https://www.idus.com/v2/search?keyword=%EC%95%A1%EB%A7%89%EC%9D%B4%EB%AA%85%ED%83%9C&keyword_channel=user",
       "snapshots": {
-        "2026-11-16": {
-          "capturedAt": "2026-11-15T20:18:43.907Z",
-          "products": {
-            "5ff57680-bbd8-4905-86a8-3eca6d0faa64": {
-              "id": "5ff57680-bbd8-4905-86a8-3eca6d0faa64",
-              "url": "https://www.idus.com/v2/product/5ff57680-bbd8-4905-86a8-3eca6d0faa64",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 1,
-              "organicRank": 1,
-              "totalSales": 1093
-            },
-            "f90f7f8f-51eb-4378-805d-81e1d2b6a42c": {
-              "id": "f90f7f8f-51eb-4378-805d-81e1d2b6a42c",
-              "url": "https://www.idus.com/v2/product/f90f7f8f-51eb-4378-805d-81e1d2b6a42c",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 2,
-              "organicRank": 2,
-              "totalSales": 3289
-            },
-            "3a77b9c2-402c-443d-a613-2f9ec1c1d2a5": {
-              "id": "3a77b9c2-402c-443d-a613-2f9ec1c1d2a5",
-              "url": "https://www.idus.com/v2/product/3a77b9c2-402c-443d-a613-2f9ec1c1d2a5",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 3,
-              "organicRank": 3,
-              "totalSales": 116
-            },
-            "3869e6e2-c0e3-404c-a76b-26b562dde458": {
-              "id": "3869e6e2-c0e3-404c-a76b-26b562dde458",
-              "url": "https://www.idus.com/v2/product/3869e6e2-c0e3-404c-a76b-26b562dde458",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 4,
-              "organicRank": 4,
-              "totalSales": 76
-            },
-            "1dc46525-78a7-4609-9cd3-031b281533e2": {
-              "id": "1dc46525-78a7-4609-9cd3-031b281533e2",
-              "url": "https://www.idus.com/v2/product/1dc46525-78a7-4609-9cd3-031b281533e2",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 5,
-              "organicRank": 5,
-              "totalSales": 39
-            },
-            "7ff2d167-9f27-4f8d-a7ca-3ef784448d4c": {
-              "id": "7ff2d167-9f27-4f8d-a7ca-3ef784448d4c",
-              "url": "https://www.idus.com/v2/product/7ff2d167-9f27-4f8d-a7ca-3ef784448d4c",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 6,
-              "organicRank": 6,
-              "totalSales": 213
-            },
-            "7b3d3d32-18f5-44d1-aa6b-371bbecca1d5": {
-              "id": "7b3d3d32-18f5-44d1-aa6b-371bbecca1d5",
-              "url": "https://www.idus.com/v2/product/7b3d3d32-18f5-44d1-aa6b-371bbecca1d5",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 7,
-              "organicRank": 7,
-              "totalSales": 65
-            },
-            "a0d47daa-4d8e-4d4f-bf24-b56dbecfc2ed": {
-              "id": "a0d47daa-4d8e-4d4f-bf24-b56dbecfc2ed",
-              "url": "https://www.idus.com/v2/product/a0d47daa-4d8e-4d4f-bf24-b56dbecfc2ed",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 8,
-              "organicRank": 8,
-              "totalSales": 82
-            },
-            "e547766a-6f1f-4ec6-b528-fa5ab12e89c9": {
-              "id": "e547766a-6f1f-4ec6-b528-fa5ab12e89c9",
-              "url": "https://www.idus.com/v2/product/e547766a-6f1f-4ec6-b528-fa5ab12e89c9",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 9,
-              "organicRank": 9,
-              "totalSales": 55
-            },
-            "963c1fe1-c517-4697-ae59-8c60c4c248c4": {
-              "id": "963c1fe1-c517-4697-ae59-8c60c4c248c4",
-              "url": "https://www.idus.com/v2/product/963c1fe1-c517-4697-ae59-8c60c4c248c4",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 10,
-              "organicRank": 10,
-              "totalSales": 159
-            },
-            "e94805bc-8760-4d83-9c98-660c3f77ada6": {
-              "id": "e94805bc-8760-4d83-9c98-660c3f77ada6",
-              "url": "https://www.idus.com/v2/product/e94805bc-8760-4d83-9c98-660c3f77ada6",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 11,
-              "organicRank": 11,
-              "totalSales": 95
-            },
-            "94afb5dc-1d5a-4606-a6fa-17fa4a986901": {
-              "id": "94afb5dc-1d5a-4606-a6fa-17fa4a986901",
-              "url": "https://www.idus.com/v2/product/94afb5dc-1d5a-4606-a6fa-17fa4a986901",
-              "title": "",
-              "artist": "",
-              "reviews": 0,
-              "advertised": false,
-              "pagePosition": 12,
-              "organicRank": 12,
-              "totalSales": 170
-            }
-          }
-        },
         "2026-11-17": {
           "capturedAt": "2026-11-16T23:42:56.893Z",
           "products": {
@@ -6450,6 +6313,176 @@
               "pagePosition": 20,
               "organicRank": 20,
               "totalSales": 66
+            }
+          }
+        },
+        "2026-12-27": {
+          "capturedAt": "2026-12-26T19:22:26.164Z",
+          "products": {
+            "5ff57680-bbd8-4905-86a8-3eca6d0faa64": {
+              "id": "5ff57680-bbd8-4905-86a8-3eca6d0faa64",
+              "url": "https://www.idus.com/v2/product/5ff57680-bbd8-4905-86a8-3eca6d0faa64",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 1,
+              "organicRank": 1,
+              "totalSales": 1129
+            },
+            "3b8a106c-9b4a-4b49-a223-36f79faad1a8": {
+              "id": "3b8a106c-9b4a-4b49-a223-36f79faad1a8",
+              "url": "https://www.idus.com/v2/product/3b8a106c-9b4a-4b49-a223-36f79faad1a8",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 2,
+              "organicRank": 2,
+              "totalSales": 228
+            },
+            "55091448-d1cf-404c-8ad6-1a167d9196c7": {
+              "id": "55091448-d1cf-404c-8ad6-1a167d9196c7",
+              "url": "https://www.idus.com/v2/product/55091448-d1cf-404c-8ad6-1a167d9196c7",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 3,
+              "organicRank": 3,
+              "totalSales": 460
+            },
+            "9ede3e10-3204-4994-9b49-347bc7b5e687": {
+              "id": "9ede3e10-3204-4994-9b49-347bc7b5e687",
+              "url": "https://www.idus.com/v2/product/9ede3e10-3204-4994-9b49-347bc7b5e687",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 4,
+              "organicRank": 4,
+              "totalSales": 166
+            },
+            "95de3c26-a128-4dbc-b40d-39a0be513056": {
+              "id": "95de3c26-a128-4dbc-b40d-39a0be513056",
+              "url": "https://www.idus.com/v2/product/95de3c26-a128-4dbc-b40d-39a0be513056",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 5,
+              "organicRank": 5,
+              "totalSales": 151
+            },
+            "e547766a-6f1f-4ec6-b528-fa5ab12e89c9": {
+              "id": "e547766a-6f1f-4ec6-b528-fa5ab12e89c9",
+              "url": "https://www.idus.com/v2/product/e547766a-6f1f-4ec6-b528-fa5ab12e89c9",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 6,
+              "organicRank": 6,
+              "totalSales": 61
+            },
+            "34d8c8aa-7ac7-41f5-b442-6f339f430936": {
+              "id": "34d8c8aa-7ac7-41f5-b442-6f339f430936",
+              "url": "https://www.idus.com/v2/product/34d8c8aa-7ac7-41f5-b442-6f339f430936",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 7,
+              "organicRank": 7,
+              "totalSales": 131
+            },
+            "862557d5-0440-4eb6-b645-73c70d8d9357": {
+              "id": "862557d5-0440-4eb6-b645-73c70d8d9357",
+              "url": "https://www.idus.com/v2/product/862557d5-0440-4eb6-b645-73c70d8d9357",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 8,
+              "organicRank": 8,
+              "totalSales": 88
+            },
+            "868760bd-b418-4d32-b6a9-80dc90ded401": {
+              "id": "868760bd-b418-4d32-b6a9-80dc90ded401",
+              "url": "https://www.idus.com/v2/product/868760bd-b418-4d32-b6a9-80dc90ded401",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 9,
+              "organicRank": 9,
+              "totalSales": 118
+            },
+            "d15da8d0-32fa-40fe-9002-daef7a3e4b50": {
+              "id": "d15da8d0-32fa-40fe-9002-daef7a3e4b50",
+              "url": "https://www.idus.com/v2/product/d15da8d0-32fa-40fe-9002-daef7a3e4b50",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 10,
+              "organicRank": 10,
+              "totalSales": 203
+            },
+            "ca5c1791-35b7-47f4-b917-db96a0e68b28": {
+              "id": "ca5c1791-35b7-47f4-b917-db96a0e68b28",
+              "url": "https://www.idus.com/v2/product/ca5c1791-35b7-47f4-b917-db96a0e68b28",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 11,
+              "organicRank": 11,
+              "totalSales": 168
+            },
+            "3de206e5-185c-47fa-8075-056a0155b2a1": {
+              "id": "3de206e5-185c-47fa-8075-056a0155b2a1",
+              "url": "https://www.idus.com/v2/product/3de206e5-185c-47fa-8075-056a0155b2a1",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 12,
+              "organicRank": 12,
+              "totalSales": 114
+            },
+            "d3c55d8c-7dee-4f82-8134-2e56a816f818": {
+              "id": "d3c55d8c-7dee-4f82-8134-2e56a816f818",
+              "url": "https://www.idus.com/v2/product/d3c55d8c-7dee-4f82-8134-2e56a816f818",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 13,
+              "organicRank": 13,
+              "totalSales": 58
+            },
+            "522090d5-565d-4d3e-b7b8-2be3ce5eeccf": {
+              "id": "522090d5-565d-4d3e-b7b8-2be3ce5eeccf",
+              "url": "https://www.idus.com/v2/product/522090d5-565d-4d3e-b7b8-2be3ce5eeccf",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 14,
+              "organicRank": 14,
+              "totalSales": null
+            },
+            "f94699ec-5b5d-4bdd-9739-387232a8ed87": {
+              "id": "f94699ec-5b5d-4bdd-9739-387232a8ed87",
+              "url": "https://www.idus.com/v2/product/f94699ec-5b5d-4bdd-9739-387232a8ed87",
+              "title": "",
+              "artist": "",
+              "reviews": 0,
+              "advertised": false,
+              "pagePosition": 15,
+              "organicRank": 15,
+              "totalSales": null
             }
           }
         }
